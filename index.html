@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detail Empire</title>
+<meta name="description" content="Detail Empire: build a car detailing empire, one shine at a time. An idle tycoon game for iPhone and Android.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root {
+    --blue: #003378;
+    --blue-deep: #001f4d;
+    --cash: #ffd23f;
+    --ink: #1d1b2b;
+    --text: #ffffff;
+    --muted: rgba(255, 255, 255, 0.72);
+    --card: rgba(255, 255, 255, 0.08);
+    --card-line: rgba(255, 255, 255, 0.16);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100vh;
+    background: radial-gradient(circle at 50% 0%, #0a4aa3 0%, var(--blue) 45%, var(--blue-deep) 100%);
+    background-color: var(--blue);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 56px 16px 32px;
+  }
+  main { width: 100%; max-width: 560px; text-align: center; }
+  .icon {
+    width: 128px; height: 128px; border-radius: 28px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  }
+  h1 {
+    margin: 24px 0 4px;
+    font-size: clamp(2.4rem, 9vw, 3.4rem);
+    font-weight: 900;
+    letter-spacing: 0.02em;
+    line-height: 1.05;
+    text-transform: uppercase;
+  }
+  h1 span { color: var(--cash); }
+  .tagline { margin: 0 0 32px; color: var(--muted); font-size: 1.1rem; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--card-line);
+    border-radius: 18px;
+    padding: 20px;
+    text-align: left;
+    margin-bottom: 16px;
+  }
+  .card h2 { margin: 0 0 8px; font-size: 1.05rem; color: var(--cash); }
+  .card p { margin: 0; color: var(--muted); }
+  .links { display: grid; gap: 12px; margin: 24px 0; }
+  .btn {
+    display: block;
+    padding: 14px 18px;
+    border-radius: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--ink);
+    background: var(--cash);
+    border: 3px solid var(--ink);
+    box-shadow: 0 4px 0 var(--ink);
+  }
+  .btn:hover { filter: brightness(1.05); }
+  .btn:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--ink); }
+  .btn.discord { background: #5865f2; color: #fff; }
+  .btn.plain { background: #fff; }
+  footer { margin-top: auto; padding-top: 32px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" width="128" height="128" alt="Detail Empire app icon">
+  <h1>Detail <span>Empire</span></h1>
+  <p class="tagline">Build a car detailing empire, one shine at a time.</p>
+
+  <div class="card">
+    <h2>The game</h2>
+    <p>Start with one bay and a slacking detailer. Hire managers, upgrade your gear, open Case Files for rare
+      cars and grow your shop into a detailing empire across the world. An idle tycoon game for iPhone and Android.</p>
+  </div>
+
+  <div class="links">
+    <a class="btn discord" href="https://discord.gg/qgyZTHNswR">Join our Discord</a>
+    <a class="btn plain" href="mailto:hamza@crowndetailing.au?subject=Detail%20Empire%20support">Contact support</a>
+    <a class="btn plain" href="https://docs.google.com/document/d/1M-g-1G24x9HOw2wwWmgwNA9JMjFhgvM16tjjOW_EafE/edit">Privacy policy</a>
+  </div>
+
+  <div class="card">
+    <h2>Need help?</h2>
+    <p>Email us with your Player ID (in the game: Shop &rsaquo; Settings &rsaquo; Player ID, tap COPY) and we'll sort it out.</p>
+  </div>
+</main>
+<footer>&copy; 2026 Detail Empire</footer>
+</body>
+</html>
