@@ -73,6 +73,21 @@
   .btn:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--ink); }
   .btn.discord { background: #5865f2; color: #fff; }
   .btn.plain { background: #fff; }
+  .downloads { display: grid; gap: 14px; margin: 0 0 32px; }
+  .btn.store {
+    background: #2ecc40;
+    color: #fff;
+    font-size: 1.35rem;
+    font-weight: 900;
+    padding: 20px 18px;
+    text-align: center;
+    letter-spacing: 0.01em;
+    border-radius: 18px;
+    box-shadow: 0 6px 0 var(--ink);
+    text-shadow: 0 2px 0 rgba(0, 0, 0, 0.25);
+  }
+  .btn.store small { display: block; font-size: 0.8rem; font-weight: 700; opacity: 0.9; }
+  .btn.store:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--ink); }
   footer { margin-top: auto; padding-top: 32px; color: var(--muted); font-size: 0.85rem; text-align: center; }
   footer a { color: var(--muted); }
 </style>
@@ -82,6 +97,11 @@
   <img class="icon" src="icon.png" width="128" height="128" alt="Detail Empire app icon">
   <h1>Detail <span>Empire</span></h1>
   <p class="tagline">Build a car detailing empire, one shine at a time.</p>
+
+  <div class="downloads">
+    <a class="btn store" href="https://apps.apple.com/app/detail-empire/id6828501852">Download for iOS<small>on the App Store</small></a>
+    <a class="btn store" href="https://play.google.com/store/apps/details?id=com.crowndetailing.idletycoon">Download for Android<small>on Google Play</small></a>
+  </div>
 
   <div class="card">
     <h2>The game</h2>
